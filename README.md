@@ -1,6 +1,6 @@
 # Hi, I'm Juboraj Ahmed 👋
 
-I’m a Computer Science graduate from **BRAC University** interested in trustworthy AI, multimodal learning, and healthcare applications. My research asks how AI systems behave when evidence is incomplete, conflicting, or misleading—and how to evaluate those failures before they affect decisions.
+I’m a Computer Science graduate from **BRAC University** interested in trustworthy AI, multimodal learning, and healthcare applications. My research asks how AI systems behave when evidence is incomplete, conflicting, or misleading and how to evaluate those failures before they affect decisions.
 
 ## Research interests
 
