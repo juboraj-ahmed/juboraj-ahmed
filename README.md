@@ -2,7 +2,7 @@
 
 Computer Science graduate from **BRAC University** with research interests in **Trustworthy AI, Vision-Language Models, Federated Learning, LLM Security, and AI for Healthcare**.
 
-My work is increasingly focused on understanding how intelligent systems behave under unreliable, adversarial, or socially conflicting information—and how we can make these systems more reliable in high-stakes settings.
+My work is increasingly focused on understanding how intelligent systems behave under unreliable, adversarial, or socially conflicting information and how we can make these systems more reliable in high-stakes settings.
 
 ---
 
