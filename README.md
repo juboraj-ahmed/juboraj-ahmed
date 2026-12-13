@@ -1,126 +1,67 @@
 # Hi, I'm Juboraj Ahmed 👋
 
-Computer Science graduate from **BRAC University** with research interests in **Trustworthy AI, Vision-Language Models, Federated Learning, LLM Security, and AI for Healthcare**.
+I’m a Computer Science graduate from **BRAC University** interested in trustworthy AI, multimodal learning, and healthcare applications. My research asks how AI systems behave when evidence is incomplete, conflicting, or misleading—and how to evaluate those failures before they affect decisions.
 
-My work is increasingly focused on understanding how intelligent systems behave under unreliable, adversarial, or socially conflicting information and how we can make these systems more reliable in high-stakes settings.
+## Research interests
 
----
+- Trustworthy and interpretable AI
+- Medical vision-language models
+- LLM security and prompt injection
+- Federated and privacy-preserving learning
+- Model robustness, uncertainty, and evaluation
 
-## 🔬 Research Interests
+## Current research
 
-* **Trustworthy Artificial Intelligence**
-* **Vision-Language Models (VLMs)**
-* **Large Language Model Security**
-* **Federated & Privacy-Preserving Machine Learning**
-* **Medical AI and Healthcare Applications**
-* **Robustness, Reliability, and Model Evaluation**
+### Trustworthy vision-language models for medical image understanding
 
----
+I’m studying how medical vision-language models respond when accompanying text contradicts evidence in an image. By holding the image and question fixed while changing the text, I aim to distinguish existing visual errors from errors introduced by misleading claims.
 
-## 🧪 Current Research
-
-### Trustworthy Vision-Language Models for Medical Image Understanding
-
-Currently investigating the reliability of medical vision-language models when their visual evidence conflicts with misleading textual or social cues.
-
-A particular focus of this work is **prompt-induced diagnostic capitulation**—understanding when and why a model abandons an evidence-supported medical answer after receiving authority-based, emotional, or corrective pressure.
-
-**Current directions include:**
-
-* Medical VLM evaluation
-* Diagnostic consistency under social pressure
-* Multimodal reasoning and visual grounding
-* Failure analysis and mechanistic investigation
-* Inference-time reliability interventions
-
----
-
-## 📄 Research & Ongoing Work
+I’m also interested in whether evidence of disagreement can help identify answers that should be referred for human review. This work involves controlled evaluation, visual grounding, failure analysis, and methods for improving reliability at inference time.
 
 ### Intra-Module Subspace Coherence
 
-**A Geometric Defense Against Composite Prompt Poisoning in Federated LoRA**
+*Ongoing research on a geometric defense against composite prompt poisoning in federated LoRA.*
 
-Ongoing research exploring robustness against composite prompt-poisoning attacks in federated parameter-efficient fine-tuning.
+This project examines how combined poisoning strategies affect federated parameter-efficient fine-tuning and how their effects might be detected or reduced.
 
-### JASAL — A Remote Patient Health Monitoring System (Driven by Federated Learning)
+## Previous research
 
-Undergraduate thesis focused on privacy-preserving machine learning for distributed healthcare environments.
+### JASAL — Federated learning for remote patient monitoring
 
-The system combines:
+My undergraduate thesis explored privacy-preserving anomaly detection across distributed healthcare settings. We evaluated the system using **32,796 synthetic patient records generated with Synthea and distributed across 10 simulated hospital sites**.
 
-* Federated learning across non-IID healthcare clients
-* Deep autoencoder-based learning
-* Differential privacy
-* Secure aggregation
-* Uncertainty estimation
-* Adaptive patient-specific decision thresholds
+The work combined federated learning, an autoencoder, differential privacy, secure aggregation, uncertainty estimation, and adaptive alert thresholds. I focused in part on making alerts more interpretable by identifying which physiological measurements contributed to an anomaly.
 
-Experiments were conducted using **32,796 patient records across 10 federated clients**.
+[Read the thesis](https://dspace.bracu.ac.bd/items/46a93453-3ae0-4d88-911d-53d23720cee6)
 
----
+### Patient-specific alert thresholds for early sepsis monitoring
 
-## 🧩 Selected Research Projects
+In a retrospective study of **40,336 intensive care patients**, I helped evaluate an empirical Bayes approach to patient-specific alert thresholds. We held the prediction model fixed to study how changing the alert rule affected detected cases, false positives, and overall utility.
+
+The manuscript has been **submitted to the *Journal of Medical Systems***.
+
+## Selected projects
 
 ### 🛡️ PromptPoisonLab
 
-Experimental framework for studying prompt-poisoning attacks and robustness in language-model systems.
-
-* 30+ poisoning strategies
-* Genetic prompt mutation
-* Semantic deduplication using FAISS
-* Attack and robustness evaluation pipelines
+An experimental framework for studying prompt-poisoning attacks and robustness in language-model systems. It includes attack generation, prompt mutation, semantic deduplication, and evaluation workflows.
 
 ### 🔐 Prompt Injection Playground
 
-A security-oriented testbed for evaluating prompt-injection vulnerabilities in LLM applications.
-
-* Multiple prompt-injection attack classes
-* Automated evaluation
-* LLM-as-a-judge and heuristic scoring
-* Failure-case analysis
+A testbed for examining prompt-injection vulnerabilities in LLM applications through automated evaluation and analysis of failure cases.
 
 ### 🏥 MediTrack
 
-Machine-learning-assisted healthcare risk assessment platform integrating predictive modeling with a Django-based application.
+A Django-based healthcare risk assessment application that integrates a machine-learning model with a user-facing platform.
 
----
+## Technical toolkit
 
-## 🛠️ Research & Technical Toolkit
+**Languages:** Python · C++ · Java · JavaScript · SQL  
+**Machine learning:** PyTorch · TensorFlow · scikit-learn · NumPy · pandas  
+**Tools and development:** Git · Docker · Linux · Jupyter · Django · Flask
 
-**Languages:**
-Python · C++ · Java · JavaScript · SQL
+## What I’m working toward
 
-**Machine Learning:**
-PyTorch · TensorFlow · Scikit-learn · NumPy · Pandas
+I want to develop reproducible evaluations that show **when an AI system changes its answer, what evidence drove that change, and when a person should review the result**. Medical AI is my current focus, and I’m interested in the same questions wherever systems must reconcile competing sources of evidence.
 
-**AI / Research:**
-Federated Learning · Vision-Language Models · Large Language Models · NLP · Deep Learning · Model Evaluation · Uncertainty Estimation
-
-**Development & Experimentation:**
-Git · GitHub · Docker · Linux · Google Colab · Jupyter · Django · Flask
-
----
-
-
----
-
-## 🎯 Current Focus
-
-I am currently focused on:
-
-* Investigating **trustworthiness failures in medical Vision-Language Models**
-* Designing controlled experiments for **diagnostic capitulation and multimodal reliability**
-* Studying **prompt poisoning and adversarial behavior in LLM systems**
-* Developing reproducible research code and evaluation pipelines
-* Preparing ongoing research for publication
-
----
-
-## 🤝 Research Collaboration
-
-I am interested in research collaborations involving:
-
-**Trustworthy AI · Medical AI · Vision-Language Models · Federated Learning · LLM Security · Privacy-Preserving Machine Learning**
-
-I am particularly interested in problems involving the **reliability, robustness, and safety of AI systems in high-stakes environments**.
+I’m open to research collaborations in trustworthy AI, medical AI, multimodal evaluation, federated learning, and LLM security.
